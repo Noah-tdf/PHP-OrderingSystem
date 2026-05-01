@@ -10,7 +10,7 @@
                 <h1 class="page-title mb-3">Inventory</h1>
                 <p class="page-copy mb-0">Product stock is checked when orders are created and checked again before processing.</p>
             </div>
-            <a href="{{ route('products.catalog') }}" class="btn-gloss align-self-start">
+            <a href="{{ route('orders.catalog') }}" class="btn-gloss align-self-start">
                 <i class="fa-solid fa-store"></i>
                 View Catalog
             </a>
@@ -43,7 +43,7 @@
     </section>
 
     <section class="table-panel">
-        <form method="GET" action="{{ route('products.index') }}" class="row g-3 align-items-end mb-4">
+        <form method="GET" action="{{ route('orders.inventory') }}" class="row g-3 align-items-end mb-4">
             <div class="col-md-7">
                 <label class="form-label" for="q">Search Inventory</label>
                 <input class="form-control" id="q" name="q" value="{{ request('q') }}" placeholder="SKU or product name">
@@ -57,7 +57,7 @@
             </div>
             <div class="col-md-3 d-flex gap-2">
                 <button class="btn-gloss flex-fill" type="submit"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
-                <a class="btn-soft" href="{{ route('products.index') }}">Reset</a>
+                <a class="btn-soft" href="{{ route('orders.inventory') }}">Reset</a>
             </div>
         </form>
 
@@ -89,7 +89,7 @@
                             <td class="text-end fw-bold">{{ $product->stock_quantity }}</td>
                             <td class="text-end">{{ $product->reorder_level }}</td>
                             <td class="text-end">
-                                <form method="POST" action="{{ route('products.restock', $product) }}" class="restock-form">
+                                <form method="POST" action="{{ route('orders.restock', $product) }}" class="restock-form">
                                     @csrf
                                     <input class="form-control" type="number" name="quantity" min="1" max="500" value="{{ max($product->reorder_level * 2, 5) }}">
                                     <button class="btn-soft" type="submit">

@@ -28,7 +28,7 @@
                 </div>
             </div>
             <div class="d-flex flex-wrap align-items-start gap-2">
-                <a href="{{ route('products.catalog') }}" class="btn-gloss">
+                <a href="{{ route('orders.catalog') }}" class="btn-gloss">
                     <i class="fa-solid fa-store"></i>
                     Browse Catalog
                 </a>
@@ -138,14 +138,14 @@
             <div class="workflow-panel mb-4">
                 <h2 class="h4 fw-bold mb-3">Things To Do</h2>
                 <div class="action-grid">
-                    <a class="action-card accent-cyan" href="{{ route('products.catalog') }}">
+                    <a class="action-card accent-cyan" href="{{ route('orders.catalog') }}">
                         <span class="action-icon"><i class="fa-solid fa-store"></i></span>
                         <span>
                             <strong class="d-block">Shop Catalog</strong>
                             <span class="entity-subtitle">Browse products and start an order.</span>
                         </span>
                     </a>
-                    <a class="action-card accent-amber" href="{{ route('products.index', ['low_stock' => 1]) }}">
+                    <a class="action-card accent-amber" href="{{ route('orders.inventory', ['low_stock' => 1]) }}">
                         <span class="action-icon"><i class="fa-solid fa-boxes-stacked"></i></span>
                         <span>
                             <strong class="d-block">Restock</strong>

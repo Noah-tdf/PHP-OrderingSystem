@@ -10,7 +10,7 @@
                 <h1 class="page-title mb-3">Create Order</h1>
                 <p class="page-copy mb-0">The server validates stock, duplicate products, discount limits, and required customer details.</p>
             </div>
-            <a href="{{ route('products.catalog') }}" class="btn-soft align-self-start">
+            <a href="{{ route('orders.catalog') }}" class="btn-soft align-self-start">
                 <i class="fa-solid fa-store"></i>
                 Browse Catalog
             </a>

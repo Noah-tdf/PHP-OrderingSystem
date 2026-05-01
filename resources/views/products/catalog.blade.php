@@ -28,14 +28,14 @@
         </div>
     </section>
 
-    <form method="GET" action="{{ route('products.catalog') }}" class="search-surface row g-3 align-items-end mb-4">
+    <form method="GET" action="{{ route('orders.catalog') }}" class="search-surface row g-3 align-items-end mb-4">
         <div class="col-md-9">
             <label class="form-label" for="q">Search Catalog</label>
             <input class="form-control" id="q" name="q" value="{{ request('q') }}" placeholder="Try scanner, shipping, security, SKU...">
         </div>
         <div class="col-md-3 d-flex gap-2">
             <button class="btn-gloss flex-fill" type="submit"><i class="fa-solid fa-magnifying-glass"></i> Search</button>
-            <a class="btn-soft" href="{{ route('products.catalog') }}">Reset</a>
+            <a class="btn-soft" href="{{ route('orders.catalog') }}">Reset</a>
         </div>
     </form>
 

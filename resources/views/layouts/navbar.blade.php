@@ -28,13 +28,13 @@
                     <a class="nav-link {{ request()->routeIs('orders.index') || request()->routeIs('orders.show') ? 'active' : '' }}" href="{{ route('orders.index') }}">Orders</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('products.catalog') ? 'active' : '' }}" href="{{ route('products.catalog') }}">Catalog</a>
+                    <a class="nav-link {{ request()->routeIs('orders.catalog') ? 'active' : '' }}" href="{{ route('orders.catalog') }}">Catalog</a>
                 </li>
                 <li class="nav-item">
                     <a class="nav-link {{ request()->routeIs('orders.create') ? 'active' : '' }}" href="{{ route('orders.create') }}">Create Order</a>
                 </li>
                 <li class="nav-item">
-                    <a class="nav-link {{ request()->routeIs('products.index') ? 'active' : '' }}" href="{{ route('products.index') }}">Inventory</a>
+                    <a class="nav-link {{ request()->routeIs('orders.inventory') ? 'active' : '' }}" href="{{ route('orders.inventory') }}">Inventory</a>
                 </li>
             </ul>
         </div>

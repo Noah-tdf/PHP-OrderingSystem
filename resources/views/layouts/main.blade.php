@@ -610,8 +610,8 @@
 </head>
 @php
     $bodyTheme = match (true) {
-        request()->routeIs('products.catalog') => 'theme-catalog',
-        request()->routeIs('products.index') => 'theme-inventory',
+        request()->routeIs('orders.catalog') => 'theme-catalog',
+        request()->routeIs('orders.inventory') => 'theme-inventory',
         request()->routeIs('orders.*') => 'theme-orders',
         default => 'theme-dashboard',
     };

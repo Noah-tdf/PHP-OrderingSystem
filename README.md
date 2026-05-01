@@ -77,18 +77,18 @@ Relationships:
 | Method | Path | Name | Purpose |
 | --- | --- | --- | --- |
 | GET | `/` | `home` | Dashboard |
-| GET | `/catalog` | `products.catalog` | Browse buyable products and start orders |
 | GET | `/orders` | `orders.index` | Search/filter order queue |
+| GET | `/orders/catalog` | `orders.catalog` | Browse buyable products and start orders |
+| GET | `/orders/inventory` | `orders.inventory` | Search/filter product stock |
+| POST | `/orders/inventory/{product}/restock` | `orders.restock` | Add stock to a product |
 | GET | `/orders/create` | `orders.create` | Create order form |
 | POST | `/orders` | `orders.store` | Save order |
 | GET | `/orders/{order}` | `orders.show` | Order detail and workflow actions |
 | POST | `/orders/{order}/process` | `orders.process` | Pending to processed |
 | POST | `/orders/{order}/ship` | `orders.ship` | Processed to shipped |
 | POST | `/orders/{order}/deliver` | `orders.deliver` | Shipped to delivered |
-| GET | `/inventory` | `products.index` | Search/filter product stock |
-| POST | `/inventory/{product}/restock` | `products.restock` | Add stock to a product |
 
-Primary integration prefix: `/orders`
+Primary integration prefix: `/orders`. Catalog, inventory, creation, queue, and workflow actions are all inside this prefix to reduce route conflicts during integration.
 
 ## Setup
 

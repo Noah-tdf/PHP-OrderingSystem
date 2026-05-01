@@ -11,7 +11,7 @@
                 <p class="page-copy mb-0">Search, filter, and open orders to continue the workflow.</p>
             </div>
             <div class="d-flex flex-wrap align-items-start gap-2">
-                <a href="{{ route('products.catalog') }}" class="btn-soft">
+                <a href="{{ route('orders.catalog') }}" class="btn-soft">
                     <i class="fa-solid fa-store"></i>
                     Catalog
                 </a>
